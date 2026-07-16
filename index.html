@@ -529,21 +529,6 @@
   .fade-up{opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease;}
   .fade-up.visible{opacity:1; transform:translateY(0);}
 
-  /* ============ PRINTABLE CV ============ */
-  #cv-print{ display:none; }
-  @media print{
-    body *{ visibility:hidden; }
-    #cv-print, #cv-print *{ visibility:visible; }
-    #cv-print{
-      display:block; position:absolute; top:0; left:0; width:100%;
-      color:#000; background:#fff; padding:36px; font-family:var(--font-body);
-    }
-    #cv-print h1{color:#0a1a2e; font-size:1.8rem; margin-bottom:2px;}
-    #cv-print h2{color:#0a1a2e; font-size:1rem; border-bottom:2px solid #e8a33d; padding-bottom:4px; margin:18px 0 10px;}
-    #cv-print .cv-meta{font-size:0.85rem; color:#333; margin-bottom:14px;}
-    #cv-print p, #cv-print li{font-size:0.85rem; color:#222; margin-bottom:4px;}
-    #cv-print ul{padding-left:18px;}
-  }
 </style>
 </head>
 <body>
@@ -576,7 +561,6 @@
       <p class="lede">Saya berfokus membangun aplikasi berbasis web dengan desain UI/UX yang baik. Saat ini sedang mempelajari deteksi AI dan pengembangan web berbasis mobile</p>
       <div class="hero-actions">
         <a href="#proyek" class="btn btn-primary">Lihat Proyek →</a>
-        <button class="btn btn-ghost" onclick="window.print()">⬇ Unduh CV</button>
       </div>
     </div>
     <div class="hero-map fade-up visible" style="transition-delay:.15s">
@@ -686,7 +670,7 @@
       <div>
         <span class="status-pill">● Proses — 2026</span>
         <h3>Aplikasi TransJakarta Inklusif</h3>
-        <p>Proyek dengan pendanaan Hibah BRIN. Membangun website TransJakarta yang mengakomodasi kebutuhan difabel, lansia, ibu hamil, dan ibu dengan anak — mulai dari rute ramah akses hingga informasi fasilitas armada.</p>
+        <p>Proyek dengan pendanaan Hibah BRIN. Membangun website TransJakarta yang mengakomodasi kebutuhan difabel, lansia, ibu hamil dan ibu membawa anak.</p>
         <div class="tag-row">
           <span class="tag">PHP</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">MySQL</span>
         </div>
@@ -772,7 +756,7 @@
 <section id="sertifikat">
   <div class="eyebrow">Penghargaan</div>
   <h2 class="section-title fade-up">Galeri Sertifikat</h2>
-  <p class="section-sub fade-up">Klik salah satu kartu untuk melihat detail.</p>
+  <p class="section-sub fade-up">ini sertifikat webinar yang pernah saya ikuti</p>
 
   <div class="cert-grid" id="certGrid"></div>
 </section>
@@ -781,7 +765,7 @@
 <section id="kontak">
   <div class="eyebrow">Hubungi Saya</div>
   <h2 class="section-title fade-up">Kontak</h2>
-  <p class="section-sub fade-up">Terbuka untuk kolaborasi proyek, magang, maupun diskusi seputar pengembangan web.</p>
+  <p class="section-sub fade-up">Terbuka untuk kolaborasi proyek, magang, maupun diskusi seputar IT.</p>
 
   <div class="contact-grid">
     <a href="mailto:putisvra@gmail.com" class="contact-card fade-up">
@@ -792,19 +776,19 @@
       <div class="contact-icon">☎</div>
       <div><div class="label">WhatsApp</div><div class="value">0858-1060-9295</div></div>
     </a>
-    <a href="#" class="contact-card fade-up">
+    <a href="https://www.instagram.com/rx.xsvraaa/" class="contact-card fade-up">
       <div class="contact-icon">in</div>
-      <div><div class="label">LinkedIn</div><div class="value">Tambahkan tautan Anda</div></div>
+      <div><div class="label">instagram</div><div class="value">@rx.xsvraaa</div></div>
     </a>
-    <a href="#" class="contact-card fade-up">
+    <a href="https://github.com/putisvra-spec" class="contact-card fade-up">
       <div class="contact-icon">⌥</div>
-      <div><div class="label">GitHub</div><div class="value">Tambahkan tautan Anda</div></div>
+      <div><div class="label">GitHub</div><div class="value">putisvra-spec</div></div>
     </a>
   </div>
 </section>
 
 <footer>
-  © 2026 Puteri Isvara Tania — Dibuat dengan HTML, CSS &amp; JavaScript.
+  © copyright by Puteri Isvara Tania
 </footer>
 
 <!-- ================= MODAL SERTIFIKAT ================= -->
@@ -818,43 +802,7 @@
   </div>
 </div>
 
-<!-- ================= CV CETAK (tersembunyi, muncul saat print) ================= -->
-<div id="cv-print">
-  <h1>Puteri Isvara Tania</h1>
-  <div class="cv-meta">
-    Jl. Kelapa Tiga RT 004/RW 003 No.4, Jagakarsa, Jakarta Selatan &nbsp;|&nbsp;
-    putisvra@gmail.com &nbsp;|&nbsp; 0858-1060-9295 &nbsp;|&nbsp; Lahir 02-12-2004
-  </div>
 
-  <h2>Ringkasan</h2>
-  <p>Mahasiswa Semester 6 Teknik Informatika di Institut Bisnis dan Informatika Kosgoro 1957, dengan pengalaman pengembangan web (HTML, CSS, PHP, MySQL) dan latar belakang administrasi/kearsipan dari SMK.</p>
-
-  <h2>Pendidikan</h2>
-  <p><strong>Institut Bisnis dan Informatika Kosgoro 1957</strong> — Teknik Informatika, Semester 6 (2023–sekarang)</p>
-  <p><strong>SMKS Bakti 17</strong> — Otomatisasi Tata Kelola Perkantoran (2020–2023)</p>
-
-  <h2>Pengalaman Proyek</h2>
-  <ul>
-    <li>Hibah BRIN — Aplikasi TransJakarta Inklusif (2026, proses): PHP, HTML, CSS, MySQL</li>
-    <li>Website Pengaduan Masyarakat, Aplikasi Warung Sederhana, Aplikasi Tiket Bus, Website PPDB Mahasiswa</li>
-    <li>UI/UX Aplikasi Klinik (Figma); Deteksi Machine Learning (Google Colab)</li>
-    <li>PKL Ragunan — Arsip &amp; distribusi pakan satwa (2023)</li>
-  </ul>
-
-  <h2>Organisasi</h2>
-  <p>HIMIF IBI Kosgoro 1957 — Divisi Acara, Penyusun &amp; Penanggung Jawab Rundown Kegiatan (Kaderisasi 2024, Kunjungan PIDI)</p>
-
-  <h2>Keterampilan</h2>
-  <p>HTML (80%), CSS (80%), PHP (70%), MySQL</p>
-
-  <h2>Sertifikat Terpilih</h2>
-  <ul>
-    <li>Mobility Programme (Inbound) — Universiti Malaysia Kelantan, 28 Sep 2025–07 Mar 2026</li>
-    <li>Workshop Computer Vision: YOLO — HIMADIF &amp; LPPM UNM, 3 Mei 2026</li>
-    <li>DSF 51.0 Data Science &amp; Machine Learning, 11–13 Mei 2026</li>
-    <li>Generative AI — SATURNZ Tech Session 3, 6 Juli 2025</li>
-  </ul>
-</div>
 
 <script>
 // ---------- DATA SERTIFIKAT ----------
